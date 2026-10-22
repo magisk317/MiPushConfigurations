@@ -1,13 +1,13 @@
 include:
   - project: magisk3171/shared/magisk-ci-toolkit
-    ref: "30dcb9c64facc024eb140a04a0f607dc07d21792"
+    ref: "5a9cef57abe852dc7798664e03ad50256a0204dd"
     file: /.gitlab/ci/cancel-mr-pipelines.yml
   # Utility-job anchor (alpine, pinned) plus the shared GitHub mirror anchor.
   - project: magisk3171/shared/magisk-ci-toolkit
-    ref: "30dcb9c64facc024eb140a04a0f607dc07d21792"
+    ref: "5a9cef57abe852dc7798664e03ad50256a0204dd"
     file: /.gitlab/ci/utility.yml
   - project: magisk3171/shared/magisk-ci-toolkit
-    ref: "30dcb9c64facc024eb140a04a0f607dc07d21792"
+    ref: "5a9cef57abe852dc7798664e03ad50256a0204dd"
     file: /.gitlab/ci/github-sync.yml
 
 workflow:
@@ -31,7 +31,7 @@ stages:
 
 variables:
   GIT_DEPTH: "0"
-  MAGISK_CI_TOOLKIT_REF: "30dcb9c64facc024eb140a04a0f607dc07d21792"
+  MAGISK_CI_TOOLKIT_REF: "5a9cef57abe852dc7798664e03ad50256a0204dd"
   MAGISK_TELEGRAM_PIN: "off"
   MAGISK_CANCEL_OLDER_MR_PIPELINES: "true"
   # Cancel the merged MR's own merge_request_event pipeline from the push
